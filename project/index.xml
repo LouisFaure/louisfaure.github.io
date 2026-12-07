@@ -2,6 +2,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LouisFaure/cubam"&gt;cubam&lt;/a&gt;&lt;/strong&gt; — GPU-accelerated BAM parsing into columns, matching velocyto, cellsnp-lite, sinto and samtools (&lt;a href="https://cubam.readthedocs.io/en/latest/"&gt;docs&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LouisFaure/cuglm"&gt;cuglm&lt;/a&gt;&lt;/strong&gt; — Batched GLM fitting on the GPU (CuPy) for Gaussian, Poisson, negative binomial and binomial models.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LouisFaure/custar"&gt;custar&lt;/a&gt;&lt;/strong&gt; — GPU port of the STAR RNA-seq aligner (STAR 2.7.2a) producing matching output.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LouisFaure/cubwa"&gt;cubwa&lt;/a&gt;&lt;/strong&gt; — Short-read alignment on the GPU, matching bwa mem 0.7.19 output.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LouisFaure/custar"&gt;custar&lt;/a&gt;&lt;/strong&gt; — GPU port of the STAR RNA-seq aligner (STAR 2.7.2a) producing matching output (&lt;a href="https://custar.readthedocs.io/en/latest/"&gt;docs&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/LouisFaure/cubwa"&gt;cubwa&lt;/a&gt;&lt;/strong&gt; — Short-read alignment on the GPU, matching bwa mem 0.7.19 output (&lt;a href="https://cubwa.readthedocs.io/en/latest/"&gt;docs&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title/><link>https://louis.faure.dev/project/wip/</link><pubDate>Thu, 01 Jan 2015 00:00:00 +0000</pubDate><guid>https://louis.faure.dev/project/wip/</guid><description/></item></channel></rss>
